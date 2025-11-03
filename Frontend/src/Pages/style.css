@@ -1,0 +1,71 @@
+/* src/components/ChickenBiryaniStory.css */
+/* style.css */
+/* style.css */
+
+.biryani-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #fffef5;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.biryani-image {
+  flex: 1 1 45%;
+  width: 100%;
+  height: 300px;
+  max-width: 500px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.biryani-image:hover{
+  transform: scale(1.05);
+  box-shadow: 0 10px 24px rgba(37, 126, 222, 0.3);
+}
+
+.biryani-text {
+  flex: 1 1 45%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1rem 0;
+  border-left: 2px solid #ffcc80;
+  padding-left: 2rem;
+}
+
+.biryani-text h2 {
+  font-size: 2rem;
+  color: #c62828;
+  margin-bottom: 1rem;
+}
+
+.biryani-text p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .biryani-container {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+
+  .biryani-text {
+    border-left: none;
+    padding-left: 0;
+    text-align: center;
+  }
+}
